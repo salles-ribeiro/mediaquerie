@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+@media (min-width:400px) and (max-width:760px){
+    *{
+         font-family: "Poppins", sans-serif;
+         margin: 0;
+         padding: 0;
+    }
+    #header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        height: 10vh;
+        /* background-color: aqua; */
+    }
+    #header h1{
+        color: #0064E0;
+        font-size: 32px;
+        margin-left: 2vw;
+        /* background-color: aqua; */
+    }
+    #header i{
+        font-size: 32px;
+        margin-right: 2vw;
+        /* background-color: aqua; */
+    }
+    #main {
+        background-color:#D3E4FE;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        /* background-color: aqua; */
+    }
+     #texts{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        font-size: 28px;
+        text-align: center;
+        margin-top: 2vh;
+        gap: 2vh;
+        /* background-color: aqua; */
+    }
+
+    #texts p{
+        font-size: 18px;
+        /* background-color: aqua; */
+    }
+
+    #texts button {
+        background-color: #0064E0;
+        width: 26vw;
+        height: 5vh;
+        color: white;
+        border-radius: 5px;
+        border: none;
+        /* background-color: aqua; */
+    }
+
+    #image img {
+        margin-top: 3vh;
+        width: 55vw;
+        margin-bottom: 2vh;
+        /* background-color: aqua; */
+    }
+
+    #nossos-servicos {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-top: 2vh;
+         /* background-color: aqua; */
+    }
+
+    #nossos-servicos h1{
+        font-size: 25px;
+    }
+
+    .box{
+        display: flex;
+        width: 80vw;
+        height: 10vh;
+        border: 1px solid #D3E4FE;
+        gap: 2vh;
+        margin-top: 2vh;
+        /* background-color: aqua; */
+    }
+
+    #cards{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+         /* background-color: aqua; */
+       
+    }
+    .icone{
+        width: 10vw;
+        height: 5vh;
+        border-radius: 50%;
+        background-color: #D3E4FE;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 30px;
+        /* background-color: aqua; */
+    }
+
+    .box-text {
+        width: 60vw;
+    }
+}
